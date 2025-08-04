@@ -1,7 +1,7 @@
 <div align="center">
   <h1 align="center">Hola, soy Christopher Chacon 👋🏽</h1>
 </div>
-<img src="./banner.jpg"  alt="banner about me">
+<!-- <img src="./banner.jpg"  alt="banner about me"> -->
 
 ![Amante del Café](https://img.shields.io/badge/-☕%20Amante%20del%20café-purple?style=flat)
 ![Full Stack Developer](https://img.shields.io/badge/-Full%20Stack%20Developer-yellow?style=flat)
