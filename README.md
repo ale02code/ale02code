@@ -13,12 +13,12 @@ const christopher = {
   role: "Full Stack Developer",
   location: "El Salvador 🇸🇻",
   interests: [
-    "Web Development",
-    "Software Architecture",
-    "Automation",
-    "Problem Solving"
+    "Web Apps & Platforms",
+    "Scripts & Automation",
+    "Business Solutions",
+    "Databases"
   ],
-  currently: "Building new things 🚀"
+  currently: "programming myself"
 };
 ```
 
