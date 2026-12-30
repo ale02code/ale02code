@@ -39,19 +39,17 @@ const christopher = {
 
 ---
 
-### `> featured_projects`
+<!-- ### `> featured_projects`
 
 - [**ale02code**](https://github.com/ale02code/ale02code) — GitHub profile configuration.
 - [**driving**](https://github.com/ale02code/driving) — Proyecto web.
 - [**travel-agency**](https://github.com/ale02code/travel-agency) — Proyecto de desarrollo web.
 - [**partTech**](https://github.com/ale02code/partTech) — Proyecto de software.
 
----
+--- -->
 
 ### `> connect_with_me`
 
 [![TikTok](https://img.shields.io/badge/TikTok-30363d?style=flat-square)](https://www.tiktok.com/@devenvironment)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2a4a?style=flat-square)](https://www.linkedin.com/in/christopher-chacon-97b1b725a)
 [![Email](https://img.shields.io/badge/Email-0f3320?style=flat-square)](mailto:chchacon02@gmail.com)
-
-<sub>Building, learning and improving every day.</sub>
