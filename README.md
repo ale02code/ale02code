@@ -50,6 +50,6 @@ const christopher = {
 
 ### `> connect_with_me`
 
-[![TikTok](https://img.shields.io/badge/TikTok-30363d?style=flat-square)](https://www.tiktok.com/@devenvironment)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2a4a?style=flat-square)](https://www.linkedin.com/in/christopher-chacon-97b1b725a)
+[![TikTok](https://img.shields.io/badge/TikTok-30363d?style=flat-square)](https://www.tiktok.com/@environment.sv)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d2a4a?style=flat-square)](https://www.linkedin.com/in/christopherchac0n)
 [![Email](https://img.shields.io/badge/Email-0f3320?style=flat-square)](mailto:chchacon02@gmail.com)
