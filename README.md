@@ -1,4 +1,4 @@
-## Christopher Chacón ✳️
+## Christopher Chacón 🧩
 
 Full Stack Developer · El Salvador 🇸🇻
 
