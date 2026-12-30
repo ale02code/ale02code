@@ -4,7 +4,6 @@
 const christopher = {
   rol: "Full Stack Developer",
   ubicacion: "El Salvador 🇸🇻",
-  lema: "Desarrollo ideas, resuelvo problemas",
   frontend: ["JavaScript", "TypeScript", "React", "Astro"],
   backend: ["Node.js", "Express"],
   datos: ["PostgreSQL", "MySQL"],
